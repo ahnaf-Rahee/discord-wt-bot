@@ -1,0 +1,22 @@
+# Secrets — never commit these
+config.json
+Bot/reporter_config.json
+
+# Database and generated data
+wt_analytics.db
+wt_analytics.db-wal
+wt_analytics.db-shm
+wt_analytics.db-journal
+Bot/backgrounds/
+
+# Logs
+Bot/logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Chrome/scraper debug output
+Scraper/debug_last_failure.html
+test_aar_output.png
